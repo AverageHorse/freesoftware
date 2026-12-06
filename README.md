@@ -132,6 +132,8 @@
 -------
 УТИЛИТЫ
 -------
+■ NanaZip: https://github.com/M2Team/NanaZip - архиватор с открытым исходным кодом на базе 7-Zip.
+
 ■ Everything: https://www.voidtools.com/ - мгновенный поиск файлов и папок по их именам.
 
 ■ Daram Renamer: https://github.com/daramkun/DaramRenamer - приложение для пакетного изменения имен файлов или папок.
