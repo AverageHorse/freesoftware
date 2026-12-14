@@ -308,6 +308,8 @@
 -----
 ■ SumatraPDF: https://www.sumatrapdfreader.org/free-pdf-reader - свободная программа, предназначенная для просмотра и печати документов в форматах PDF, DjVu, FB2, ePub, MOBI, CHM, XPS, CBR/CBZ, для платформы Windows.
 
+■ PdfCraft: https://github.com/storytold/pdfcraft - программа для чтения и редактирования PDF-файлов с открытым исходным кодом, написанная на чистом языке Rust и работающая в macOS, Windows, Linux, FreeBSD, а также в веб-среде.
+
 ■ FocusWriter: https://gottcode.org/focuswriter/ - свободный текстовый редактор с минималистичным пользовательским интерфейсом.
 
 ■ Koodo Reader: https://github.com/koodo-reader/koodo-reader - полностью бесплатная и открытая кроссплатформенная читалка электронных книг, позволяющая читать и сохранять ваши электронные книги удобным и организованным образом, всё это — в одной библиотеке.
